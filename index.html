@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | GCT — Gestion des Stocks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+
+    <!-- Second ambient orb -->
+    <div class="orb2"></div>
+
+    <div class="login-container">
+
+        <!-- Bottom corner brackets -->
+        <div class="corner-bl"></div>
+        <div class="corner-br"></div>
+
+        <div class="log">
+           
+            <strong>Groupe Chimique Gabès</strong>
+        </div>
+
+        <span class="login-subtitle">Gestion des Stocks</span>
+        <div class="login-divider"></div>
+
+        <form id="loginForm" onsubmit="return false;">
+            <input type="text" id="username" placeholder="Nom d'utilisateur" required autocomplete="off">
+            <input type="password" id="password" placeholder="Mot de passe" required>
+
+            <select id="role">
+                <option value="" disabled selected>— Choisir votre poste —</option>
+                <option value="chef_magasin">👨‍🏭  Chef Magasin</option>
+                <option value="chef_division">🏢  Chef Division</option>
+                <option value="admin">⚙  Administrateur</option>
+                <option value="service">👤  Service</option>
+            </select>
+
+            <div class="connexion">
+                <a id="loginBtn" onclick="handleLogin()">
+                    <span>Se connecter</span>
+                </a>
+            </div>
+        </form>
+
+        <div class="login-footer">© 2025 Groupe Chimique de Gabès</div>
+    </div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

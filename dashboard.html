@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | GCT — Gestion des Stocks</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar">
+    <div class="nav-left">
+        
+        <span>GCT — Stocks</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="Articles.html">Articles</a></li>
+        <li><a href="magasin.html">Magasins</a></li>
+        <li><a href="Mouvements.html">Mouvements</a></li>
+    </ul>
+
+    <a href="index.html" class="logout"><span>Déconnexion</span></a>
+</nav>
+
+<!-- ══ DASHBOARD ══ -->
+<section class="dashboard">
+    <h1>Espace de Gestion</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="Gestion des Articles.webp" class="card-img" alt="Articles">
+            <h3>Gestion des Articles</h3>
+            <p>Ajouter, modifier et consulter les articles en stock.</p>
+            <a href="Articles.html" class="btn-card"><span>Accéder</span></a>
+        </div>
+
+        <div class="card">
+            <img src="Gestion des Magasins.jpg" class="card-img" alt="Magasins">
+            <h3>Gestion des Magasins</h3>
+            <p>Organiser et superviser les différents magasins.</p>
+            <a href="magasin.html" class="btn-card"><span>Accéder</span></a>
+        </div>
+
+        <div class="card">
+            <img src="Suivi des entrées et sorties de stock.webp" class="card-img" alt="Mouvements">
+            <h3>Mouvements</h3>
+            <p>Suivi des entrées et sorties de stock en temps réel.</p>
+            <a href="Mouvements.html" class="btn-card"><span>Accéder</span></a>
+        </div>
+
+        <div class="card">
+            <img src="Rapports & Historique.webp" class="card-img" alt="Rapports">
+            <h3>Rapports & Historique</h3>
+            <p>Analyser la consommation et les transferts.</p>
+            <a href="#charts" class="btn-card"><span>Voir</span></a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ══ CHARTS ══ -->
+<section class="charts-section" id="charts">
+    <h2>Consommation mensuelle</h2>
+    <canvas id="chartMonthly"></canvas>
+
+    <h2>Articles les plus utilisés</h2>
+    <canvas id="chartTopArticles"></canvas>
+</section>
+
+<footer class="footer">
+    © 2025 Groupe Chimique de Gabès
+</footer>
+
+<script src="js/dashboard.js"></script>
+<script src="js/analytics.js"></script>
+</body>
+</html>

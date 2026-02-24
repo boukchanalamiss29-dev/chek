@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magasins | GCT — Gestion des Stocks</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar">
+    <div class="nav-left">
+       
+        <span>GCT — Stocks</span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="Articles.html">Articles</a></li>
+        <li><a href="magasin.html" class="active">Magasins</a></li>
+        <li><a href="Mouvements.html">Mouvements</a></li>
+    </ul>
+    <a href="index.html" class="logout"><span>Déconnexion</span></a>
+</nav>
+
+<!-- ══ CONTENT ══ -->
+<section class="content">
+    <h1>Gestion des Magasins</h1>
+
+    <div class="actions">
+        <button id="addMagasinBtn"><span>+ Ajouter un magasin</span></button>
+        <input type="text" id="searchMagasin" placeholder="🔍  Rechercher un magasin…">
+    </div>
+
+    <table id="magasinsTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nom du Magasin</th>
+                <th>Localisation</th>
+                <th>Capacité</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Injecté via JS -->
+        </tbody>
+    </table>
+</section>
+
+<footer class="footer">
+    © 2025 Groupe Chimique de Gabès
+</footer>
+
+<style>
+.active { color: #4ade80 !important; }
+.active::after { width: 100% !important; }
+</style>
+
+<script src="js/magasin.js"></script>
+</body>
+</html>
